@@ -1,0 +1,36 @@
+{
+  "name": "api-alimentacao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hugoamorims10/Api-Alimentacao.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hugoamorims10/Api-Alimentacao/issues"
+  },
+  "homepage": "https://github.com/hugoamorims10/Api-Alimentacao#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "sequelize-cli": "^6.6.3",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
